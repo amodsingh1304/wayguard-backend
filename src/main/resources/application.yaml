@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: wayguard-backend
+  profiles:
+    active: local
+  main:
+    banner-mode: off
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+    show-sql: false
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    baseline-on-migrate: true
+
+server:
+  port: 8080
+
+logging:
+  level:
+    root: INFO
+    com.wayguard.backend: INFO
+    org.flywaydb.core.internal.database.base: ERROR

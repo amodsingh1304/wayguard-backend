@@ -1,0 +1,41 @@
+# Compiled output
+target/
+!target/classes/META-INF/
+*.jar
+*.war
+*.ear
+
+# Maven
+.mvn/
+!mvnw
+!mvnw.cmd
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Environment and secrets
+.env
+.env.*
+application-local.properties
+application-prod.properties
+
+# H2
+*.db
+*.mv.db
+*.trace.db
